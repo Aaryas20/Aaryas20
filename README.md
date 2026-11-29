@@ -22,24 +22,32 @@
 
 </div>
 
----
 
 ## ✦ ABOUT ME
 
-<img align="right" width="270" src="https://github-readme-stats.vercel.app/api?username=Aaryas20&show_icons=true&theme=tokyonight&hide_border=true&bg_color=09090F&title_color=A78BFA&icon_color=22D3EE&text_color=E2E8F0" />
+<div align="center">
 
-Hello! I'm **Sanchita Patil**, a passionate Computer Engineering student who loves exploring technology and turning ideas into practical solutions.
+### Hi, I'm Sanchita Patil! 👋
 
-🎓 Second-Year B.Tech Computer Engineering Student  
-🏛️ Zeal College of Engineering & Research, Pune  
-💻 Interested in Software & Web Development  
-🧠 Learning Data Structures and Algorithms  
-🚀 Exploring Artificial Intelligence and modern technologies  
-🌱 Believe in continuous learning and consistent growth  
+**Computer Engineering Student | Aspiring Software Developer**
 
-<br clear="right"/>
+</div>
 
-> "Great things are built one line of code at a time."
+I'm a Second-Year B.Tech Computer Engineering student at **Zeal College of Engineering & Research, Pune**.
+
+I enjoy exploring technology, developing practical applications, and transforming ideas into meaningful projects.
+
+- 🎓 S.Y. B.Tech Computer Engineering
+- 💻 Learning Java, C++, and Data Structures
+- 🌐 Exploring Web Development
+- 🤖 Interested in Artificial Intelligence
+- 🚀 Building real-world projects
+- 🌱 Always learning and improving
+
+**My Philosophy:** Learn. Build. Innovate. Repeat.
+
+---
+
 
 ---
 
